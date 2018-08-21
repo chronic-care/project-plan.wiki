@@ -1,4 +1,4 @@
-# Project Overview
+# Project Overview & Motivation
 
 This project will initially focus on Chronic Kidney Disease (CKD) with comorbidities, particularly diabetes and hypertension. We will continue work already underway focusing on healthcare challenges identified by the [Electronic CKD Care Plan Working Group of the NIH National Institute of Diabetes and Digestive and Kidney Diseases](https://www.niddk.nih.gov/health-information/communication-programs/nkdep/working-groups/health-information-technology/development-electronic-ckd-care-plan), to address the transfer of health information and transitions of care for patients with chronic kidney disease (CKD). Chronic kidney disease (CKD) is a condition in which the kidneys are damaged or cannot filter blood as well as healthy kidneys. Because of this, excess fluid and waste from the blood remain in the body and may cause other health problems.
 
